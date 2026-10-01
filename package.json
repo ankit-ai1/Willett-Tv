@@ -4,15 +4,17 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "build:preview": "VITE_HASH_ROUTER=true vite build --config vite.preview.config.ts"
+    "build:preview": "node init && VITE_HASH_ROUTER=true vite build --config vite.preview.config.ts"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
     "framer-motion": "^13.4.6",
     "lucide-react": "^1.49.0",
+    "node-fetch": "^3.3.2",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.4"
